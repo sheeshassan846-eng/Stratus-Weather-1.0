@@ -1,0 +1,6 @@
+{
+  "name": "Stratus Weather",
+  "description": "Live weather, 5-day forecast, air quality index, and severe weather alerts console.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": []
+}
